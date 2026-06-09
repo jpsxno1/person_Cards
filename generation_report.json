@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-06-09T11:39:20.875403",
+  "generated_at": "2026-06-09T17:14:08.980228",
   "total_members": 3,
-  "base_url": "https://jpsxno1.gitee.io/person-cards",
+  "base_url": "https://jpsxno1.github.io/person_Cards",
   "members": [
     {
       "name": "张三",
@@ -9,7 +9,7 @@
       "rank": "技术总监 / 高级架构师",
       "company": "XX科技有限公司",
       "phone": "138-0000-0001",
-      "page_url": "https://jpsxno1.gitee.io/person-cards/pages/10000001.html",
+      "page_url": "https://jpsxno1.github.io/person_Cards/pages/10000001.html",
       "html_file": "output\\pages\\10000001.html",
       "qr_file": "output\\qrcodes\\10000001.png"
     },
@@ -19,7 +19,7 @@
       "rank": "产品总监",
       "company": "XX科技有限公司",
       "phone": "138-0000-0002",
-      "page_url": "https://jpsxno1.gitee.io/person-cards/pages/10000002.html",
+      "page_url": "https://jpsxno1.github.io/person_Cards/pages/10000002.html",
       "html_file": "output\\pages\\10000002.html",
       "qr_file": "output\\qrcodes\\10000002.png"
     },
@@ -29,7 +29,7 @@
       "rank": "市场总监",
       "company": "XX科技有限公司222",
       "phone": "138-0000-0003",
-      "page_url": "https://jpsxno1.gitee.io/person-cards/pages/10000003.html",
+      "page_url": "https://jpsxno1.github.io/person_Cards/pages/10000003.html",
       "html_file": "output\\pages\\10000003.html",
       "qr_file": "output\\qrcodes\\10000003.png"
     }
